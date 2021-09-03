@@ -1,6 +1,6 @@
 # Welcome to the WEB_ICP2 wiki!
 
-## In Class Programming (ICP):
+## In Class Programming (ICP 2):
 
 ### **HTML Task**
 1. Create an HTML document named "index.html".
