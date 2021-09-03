@@ -4,6 +4,8 @@ In Class Programming (ICP):
 HTML Task
 1. Create an HTML document named "index.html".
 
+![](https://github.com/tdctkz/WEB_ICP2/blob/main/documents/Task1-1.png)
+
 2. The page should contain
 • paragraphs
 • Headings
