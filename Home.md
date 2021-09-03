@@ -18,3 +18,6 @@
 • images at appropriate locations in the HTML file and should be clickable, i.e., when you click the image, it should redirect you to the location of the image in a new tab
 • any relevant video/YouTube video. The video should have controls like play, pause, etc.
 
+***
+![](https://github.com/tdctkz/WEB_ICP2/blob/main/documents/Task1-2.png)
+
