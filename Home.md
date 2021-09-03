@@ -7,7 +7,8 @@
 
 ![](https://github.com/tdctkz/WEB_ICP2/blob/main/documents/Task1-1.png)
 
-2. The page should contain
+2. The page should contain:
+
 • paragraphs
 • Headings
 • unordered list
