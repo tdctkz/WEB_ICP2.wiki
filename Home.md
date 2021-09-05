@@ -38,7 +38,8 @@
 
 ![](https://github.com/tdctkz/WEB_ICP2/blob/main/documents/Task2.png)
 
-(Task 3)
+### Task 3
+
 **3. As shown in the Image II, create a 'cube-shaped color grid' using HTML <div>, <span> elements and CSS elements**
 
 **• Each color grid should be 70 × 70**
