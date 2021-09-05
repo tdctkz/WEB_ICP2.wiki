@@ -7,6 +7,7 @@
 
 ![](https://github.com/tdctkz/WEB_ICP2/blob/main/documents/Task1-1.png)
 
+The following screenshots shows a simple webpage I have created satisfying all the requirements
 **2. The page should contain:**
 
 **• paragraphs**
@@ -36,6 +37,7 @@
 
 **2. As shown in Image I, add the notifications icon and your image in the corner of the page and the recently opened tabs below the search bars of Google.**
 
+I have added a bit more code to make the previously opened tabs appear as well as put a logo image.
 ![](https://github.com/tdctkz/WEB_ICP2/blob/main/documents/Task2.png)
 
 ### Task 3
@@ -48,6 +50,6 @@
 
 **• No mandatory of colors (you can choose colors you like)**
 
-
+Below is the screenshot showing how a 70x70 grid
 ![](https://github.com/tdctkz/WEB_ICP2/blob/main/documents/Task3.png)
 Cube-shaped color grid
