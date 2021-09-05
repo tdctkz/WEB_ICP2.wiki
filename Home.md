@@ -2,7 +2,7 @@
 
 ## In Class Programming (ICP 2):
 
-### **HTML Task**
+### **HTML Task** (Task 1)
 **1. Create an HTML document named "index.html".**
 
 ![](https://github.com/tdctkz/WEB_ICP2/blob/main/documents/Task1-1.png)
@@ -30,7 +30,7 @@
 
 ![](https://github.com/tdctkz/WEB_ICP2/blob/main/documents/Task1-3.png)
 
-### **CSS Task**
+### **CSS Task** (Task 2)
 
 **1. Download the Source Code and run the starter code given in the 'Inclass' folder with WebStorm**
 
@@ -38,6 +38,7 @@
 
 ![](https://github.com/tdctkz/WEB_ICP2/blob/main/documents/Task2.png)
 
+(Task 3)
 **3. As shown in the Image II, create a 'cube-shaped color grid' using HTML <div>, <span> elements and CSS elements**
 
 **• Each color grid should be 70 × 70**
