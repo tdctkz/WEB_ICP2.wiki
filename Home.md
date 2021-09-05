@@ -7,7 +7,6 @@
 
 ![](https://github.com/tdctkz/WEB_ICP2/blob/main/documents/Task1-1.png)
 
-The following screenshots shows a simple webpage I have created satisfying all the requirements
 **2. The page should contain:**
 
 **• paragraphs**
@@ -26,6 +25,7 @@ The following screenshots shows a simple webpage I have created satisfying all t
 
 **• any relevant video/YouTube video. The video should have controls like play, pause, etc.**
 
+The following screenshots shows a simple webpage I have created satisfying all the requirements
 ***
 ![](https://github.com/tdctkz/WEB_ICP2/blob/main/documents/Task1-2.png)
 
