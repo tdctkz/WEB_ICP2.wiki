@@ -76,4 +76,4 @@ HTML code
 ![](https://github.com/tdctkz/WEB_ICP2/blob/main/documents/Task3_html_code.png)
 
 CSS code
-![]https://github.com/tdctkz/WEB_ICP2/blob/main/documents/Task3_css_code.png)
+![](https://github.com/tdctkz/WEB_ICP2/blob/main/documents/Task3_css_code.png)
