@@ -50,3 +50,4 @@
 
 
 ![](https://github.com/tdctkz/WEB_ICP2/blob/main/documents/Task3.png)
+Cube-shaped color grid
