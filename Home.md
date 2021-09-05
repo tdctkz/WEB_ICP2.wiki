@@ -34,6 +34,11 @@ The following screenshots shows a simple webpage I have created satisfying all t
 
 ![](https://github.com/tdctkz/WEB_ICP2/blob/main/documents/Task1-3.png)
 
+HTML code
+
+![](https://github.com/tdctkz/WEB_ICP2/blob/main/documents/Task1_html_code1.png)
+![](https://github.com/tdctkz/WEB_ICP2/blob/main/documents/Task1_html_code2.png)
+
 ### **CSS Task** (Task 2)
 
 **1. Download the Source Code and run the starter code given in the 'Inclass' folder with WebStorm**
