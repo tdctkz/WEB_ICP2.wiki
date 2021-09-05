@@ -49,12 +49,12 @@ I have added a bit more code to make the previously opened tabs appear as well a
 ![](https://github.com/tdctkz/WEB_ICP2/blob/main/documents/Task2.png)
 
 HTML code
-https://github.com/tdctkz/WEB_ICP2/blob/main/documents/Task2_html_code1.png
-https://github.com/tdctkz/WEB_ICP2/blob/main/documents/Task2_html_code2.png
-https://github.com/tdctkz/WEB_ICP2/blob/main/documents/Task2_html_code3.png
+![](https://github.com/tdctkz/WEB_ICP2/blob/main/documents/Task2_html_code1.png)
+![](https://github.com/tdctkz/WEB_ICP2/blob/main/documents/Task2_html_code2.png)
+![](https://github.com/tdctkz/WEB_ICP2/blob/main/documents/Task2_html_code3.png)
 
 CSS code
-https://github.com/tdctkz/WEB_ICP2/blob/main/documents/Task2_css_code.png
+![](https://github.com/tdctkz/WEB_ICP2/blob/main/documents/Task2_css_code.png)
 
 ### Task 3
 
@@ -73,7 +73,7 @@ Below is the screenshot showing how a 70x70 grid
 Cube-shaped color grid
 
 HTML code
-https://github.com/tdctkz/WEB_ICP2/blob/main/documents/Task3_html_code.png
+![](https://github.com/tdctkz/WEB_ICP2/blob/main/documents/Task3_html_code.png)
 
 CSS code
-https://github.com/tdctkz/WEB_ICP2/blob/main/documents/Task3_css_code.png
+![]https://github.com/tdctkz/WEB_ICP2/blob/main/documents/Task3_css_code.png)
