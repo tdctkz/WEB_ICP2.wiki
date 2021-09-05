@@ -1,6 +1,8 @@
 # Welcome to the WEB_ICP2 wiki!
-
+[Web_ICP2](https://github.com/tdctkz/WEB_ICP2)
 ## In Class Programming (ICP 2):
+[documents](https://github.com/tdctkz/WEB_ICP2/tree/main/documents)
+[source](https://github.com/tdctkz/WEB_ICP2/tree/main/source)
 
 ### **HTML Task** (Task 1)
 **1. Create an HTML document named "index.html".**
