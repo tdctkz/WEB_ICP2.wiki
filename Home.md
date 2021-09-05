@@ -54,5 +54,7 @@ I have added a bit more code to make the previously opened tabs appear as well a
 **• No mandatory of colors (you can choose colors you like)**
 
 Below is the screenshot showing how a 70x70 grid
+
 ![](https://github.com/tdctkz/WEB_ICP2/blob/main/documents/Task-3.png)
+
 Cube-shaped color grid
